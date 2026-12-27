@@ -7,9 +7,5 @@
   "notes": {
     "ar": "تحديث 2.8.4:\n- إصلاح على السيرفر: كود التحقق بقى يتبعت على تليجرام حتى قبل ما الحساب يتعمل، لأن الربط بيحصل والشكل لسه مفتوح. قبل كده السيرفر كان بيرد «مفيش حساب» ويفشل.\n- لو البوت محتاج Start أو محظور، التطبيق بيقول «دوس Start في البوت الأول» بدل رسالة فشل عامة.\n- باقي حاجات 2.8.3 زي ما هي: الزرار بيبعت على تليجرام، لغة التطبيق من التليفون أول مرة، خانة التليفون، والتعريب.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد مرة واحدة، وخزنتك المحلية زي ما هي.",
     "en": "Version 2.8.4:\n- A server fix: the verification code now goes to Telegram even before the account exists, because the link happens while the form is still open. The server used to answer \"no account\" and fail.\n- When the bot needs Start or is blocked, the app says \"press Start in the bot first\" instead of a generic failure.\n- Everything from 2.8.3 is unchanged: the button sends over Telegram, the app language follows the phone on first run, the phone box, and the localisation.\n- After updating, the app asks you to sign in once; your local vault stays untouched."
-  },
-  "adminNotes": {
-    "ar": "للأدمن: /code/send و/code/verify بقوا يقبلوا owner = pending:<email> من pending_telegram_links لما الحساب لسه مش موجود، والكود بيتخزن على نفس الـowner ويتحول للحساب وقت الـregister. أخطاء تليجرام بقت متفرقة: 409 no_start (chat not found أو محظور) و502 telegram_failed مع نص الرد. التحديث الإجباري من minSupportedVersionCode. الـAPK موقّع بنفس الشهادة 8121e97e…137a9.",
-    "en": "Admin: /code/send and /code/verify now accept owner = pending:<email> from pending_telegram_links while the account does not exist yet, and the code is filed under that owner and moves to the account at register. Telegram failures are now distinct: 409 no_start (chat not found or blocked) and 502 telegram_failed with the raw description. A mandatory update is set by minSupportedVersionCode. The APK is signed with the same certificate 8121e97e…137a9."
   }
 }

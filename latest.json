@@ -1,11 +1,11 @@
 {
-  "versionCode": 49,
-  "versionName": "2.8.9",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.9/Password-Saver-2-v2.8.9-arm64-release.apk",
-  "sha256": "6ad8bb3a977dd675b07ba035f267bcbb7393dc0318ab29de040c2dd89f17bf3f",
+  "versionCode": 50,
+  "versionName": "2.8.10",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.10/Password-Saver-2-v2.8.10-arm64-release.apk",
+  "sha256": "691c8a25f355afa3ab6353a08032bd05805c097d37542d55870951b8650c93e1",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.9:\n- حماية من التخمين: بعد 10 باسوردات غلط على نفس الإيميل في ربع ساعة، السيرفر يوقف المحاولات ويقولك تستنى شوية بدل ما يفضل يقبل تخمين طول اليوم.\n- رسالة واضحة في الشاشة: «محاولات كتير غلط. استنى شوية وجرب تاني».\n- أول محاولة صح بتمسح العدّاد.\n- باقي حاجات 2.8.8 زي ما هي.",
-    "en": "Version 2.8.9:\n- Guessing protection: after 10 wrong passwords on one email within 15 minutes the server stops answering tries and says to wait, instead of accepting guesses all day.\n- The screen says it plainly: too many wrong tries, wait a few minutes.\n- A correct sign-in clears the count.\n- Everything from 2.8.8 is unchanged."
+    "ar": "تحديث 2.8.10:\n- كارت التحديث بقى ظاهر على كل الشاشات اللي قبل تسجيل الدخول: شاشة البداية (الاختيار)، إنشاء حساب، نسيت الباسورد، وشاشة القفل. قبل كده كان ناقص في شاشة البداية والتسجيل والاستعادة والقفل.\n- الكارت بيعرض اسم النسخة الجديدة، والضغط عليه بيفتح شاشة التحديث اللي فيها التحميل والحجم والنسبة.\n- شاشة تسجيل الدخول فيها الكارت الكامل زي ما هو (الحجم + شريط التقدم).\n- باقي حاجات 2.8.9 زي ما هي.",
+    "en": "Version 2.8.10:\n- The update card now shows on every screen before sign-in: the start screen, signup, forgot password, and the lock screen. It was missing on the start, signup, recovery and lock screens.\n- The card names the new version, and tapping it opens the update screen with the download, its size and its progress.\n- The sign-in screen keeps its fuller card, with the size and the progress bar in place.\n- Everything from 2.8.9 is unchanged."
   }
 }

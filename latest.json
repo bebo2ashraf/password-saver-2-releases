@@ -1,0 +1,15 @@
+{
+  "versionCode": 29,
+  "versionName": "2.7.0",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.7.0/Password-Saver-2-v2.7.0-arm64-release.apk",
+  "sha256": "649d04285ec643354a1f9aff4be5893b703fdcc28335b04b628ea50259668382",
+  "minSupportedVersionCode": 0,
+  "notes": {
+    "ar": "تحديث 2.7.0:\n- زرار الحالة بقى بالصور الجديدة: أخضر معناها متوصل، وأحمر معناها مش متوصل.\n- الهيدر في العربي اتظبط: القائمة على اليمين والعنوان جنبها.\n- شاشة التحديث بقت تقول «جاري تثبيت التحديث…» أثناء التثبيت، وبعدها «التحديث اتثبت» مع زرار إعادة تشغيل.\n- كل النصوص بقت عربي: أسماء الحقول، التاجات، رسايل الخطأ، أزرار نافذة التحديث، شاشة التصنيفات، وحالة الخزنة الفاضية.\n- التصنيفات بتظهر بالعربي (البنوك، العمل، التواصل، التسوق، الإيميل، أخرى)، والتصنيف اللي بتكتبه بنفسك بيفضل زي ما كتبته.\n- صلاحيات الأدمن بالعربي: أدمن أساسي، أدمن مساعد، مستخدم عادي.\n- صفحة المساعدة فيها صورة حقيقية لزرار الحالة ولمبة الشبكة.\n- آخر صف في شاشة تعديل الباسورد مش بيتقطع تحت زرار الحفظ.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد، وخزنتك المحلية زي ما هي.",
+    "en": "Version 2.7.0:\n- New status button artwork: green means connected, red means not connected.\n- Arabic header layout fixed: menu on the right, title beside it.\n- Update screen now says \"Installing the update…\" while installing, then \"Update installed\" with a restart button.\n- Every remaining English string translated: field names, tags, error messages, update dialog buttons, categories screen, empty vault state.\n- Categories are shown in Arabic (Banks, Work, Social, Shopping, Mail, Other); a category you typed yourself stays as you typed it.\n- Admin roles in Arabic: primary admin, assistant admin, regular user.\n- Help page uses real screenshots for the status button and the network light.\n- The last row on the edit screen no longer sits under the save button.\n- After updating, the app asks you to sign in again; your local vault stays untouched."
+  },
+  "adminNotes": {
+    "ar": "للأدمن: البناء ده بيغيّر رقم النسخة لـ29، وبالتالي الخروج الإجباري هيتفعّل مرة واحدة لكل مستخدم بعد التحديث. مفيش تغيير في شكل الخزنة ولا في صيغة النسخة المشفّرة، والـAPK موقّع بنفس الشهادة 8121e97e…137a9 فالتحديث بيتثبت فوق القديم.",
+    "en": "Admin: this build bumps the versionCode to 29, so the forced sign-out fires once for every user after the update. No change to the vault format or the encrypted backup format, and the APK is signed with the same certificate 8121e97e…137a9, so it installs over the old one."
+  }
+}

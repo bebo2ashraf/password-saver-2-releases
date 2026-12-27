@@ -1,11 +1,11 @@
 {
-  "versionCode": 48,
-  "versionName": "2.8.8",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.8/Password-Saver-2-v2.8.8-arm64-release.apk",
-  "sha256": "ee407c1a2df0abab7ff8a5c1b01764ca06d57ca0c4af0bd644cb56bc1373ec83",
+  "versionCode": 49,
+  "versionName": "2.8.9",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.9/Password-Saver-2-v2.8.9-arm64-release.apk",
+  "sha256": "6ad8bb3a977dd675b07ba035f267bcbb7393dc0318ab29de040c2dd89f17bf3f",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.8:\n- شاشة بداية جديدة: اختيارين واضحين «إنشاء حساب» و«تسجيل الدخول» قبل أي فورم، وكمان الدخول كزائر.\n- لو الإيميل اللي جوجل رجّعه عنده حساب على السيرفر، التطبيق يوديك صفحة الدخول بنفس الإيميل مع رسالة «الإيميل ده مسجل، ادخل بكلمة السر» بدل ما يعيد التسجيل من الأول.\n- البحث بقى يوحّد الهمزات والتشكيل: «احمد» بيلاقي «أحمد»، و«صلاة» بيلاقي «صلاه».\n- مولّد الباسورد ما يطلعش باسورد ناقص مجموعة من المجموعات اللي اخترتها.\n- باقي حاجات 2.8.7 زي ما هي.",
-    "en": "Version 2.8.8:\n- A new start screen with two clear choices, Create an account and Sign in, before any form, plus the guest way in.\n- When the Google address already has an account on the server, the app takes you to sign-in with that address and the message \"this email is already registered, sign in with the password\" instead of starting signup again.\n- Search folds Arabic letter forms: typing without hamza finds the record that has it.\n- The password generator can no longer return a password missing one of the chosen character sets.\n- Everything from 2.8.7 is unchanged."
+    "ar": "تحديث 2.8.9:\n- حماية من التخمين: بعد 10 باسوردات غلط على نفس الإيميل في ربع ساعة، السيرفر يوقف المحاولات ويقولك تستنى شوية بدل ما يفضل يقبل تخمين طول اليوم.\n- رسالة واضحة في الشاشة: «محاولات كتير غلط. استنى شوية وجرب تاني».\n- أول محاولة صح بتمسح العدّاد.\n- باقي حاجات 2.8.8 زي ما هي.",
+    "en": "Version 2.8.9:\n- Guessing protection: after 10 wrong passwords on one email within 15 minutes the server stops answering tries and says to wait, instead of accepting guesses all day.\n- The screen says it plainly: too many wrong tries, wait a few minutes.\n- A correct sign-in clears the count.\n- Everything from 2.8.8 is unchanged."
   }
 }

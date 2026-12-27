@@ -1,11 +1,11 @@
 {
-  "versionCode": 50,
-  "versionName": "2.8.10",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.10/Password-Saver-2-v2.8.10-arm64-release.apk",
-  "sha256": "691c8a25f355afa3ab6353a08032bd05805c097d37542d55870951b8650c93e1",
+  "versionCode": 51,
+  "versionName": "2.8.11",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.11/Password-Saver-2-v2.8.11-arm64-release.apk",
+  "sha256": "1a8d460d404b938e706e72f491032ea7b32de53a230fdb60475fb482121b7a66",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.10:\n- كارت التحديث بقى ظاهر على كل الشاشات اللي قبل تسجيل الدخول: شاشة البداية (الاختيار)، إنشاء حساب، نسيت الباسورد، وشاشة القفل. قبل كده كان ناقص في شاشة البداية والتسجيل والاستعادة والقفل.\n- الكارت بيعرض اسم النسخة الجديدة، والضغط عليه بيفتح شاشة التحديث اللي فيها التحميل والحجم والنسبة.\n- شاشة تسجيل الدخول فيها الكارت الكامل زي ما هو (الحجم + شريط التقدم).\n- باقي حاجات 2.8.9 زي ما هي.",
-    "en": "Version 2.8.10:\n- The update card now shows on every screen before sign-in: the start screen, signup, forgot password, and the lock screen. It was missing on the start, signup, recovery and lock screens.\n- The card names the new version, and tapping it opens the update screen with the download, its size and its progress.\n- The sign-in screen keeps its fuller card, with the size and the progress bar in place.\n- Everything from 2.8.9 is unchanged."
+    "ar": "تحديث 2.8.11:\n- إصلاح مهم: شاشة «تسجيل الدخول» كانت بعد ما تضغط جوجل تقولك «الإيميل ده مسجل، ادخل بكلمة السر» — كانت بتقرا مسار التسجيل بدل مسار الدخول. اتصلح: مسار الدخول ما بيفتحش شاشة التسجيل خالص، وما بيديش رسالة التسجيل.\n- لو الإيميل عنده حساب على السيرفر بس الجهاز ده مفيهوش نسخة: رسالة واضحة إن الحساب على السيرفر ومش على الجهاز، بدل ما يقولك «مسجل، ادخل».\n- لو الإيميل مش مسجل ودخلت من شاشة الدخول: «مفيش حساب بالإيميل ده. اعمل حساب الأول» — بدل ما يفتح فورم التسجيل من غير ما تقصد.\n- باقي حاجات 2.8.10 زي ما هي.",
+    "en": "Version 2.8.11:\n- Important fix: the sign-in screen answered \"this email is already registered, sign in with the password\" after Google. It was reading the signup path instead of the sign-in path. Fixed: signing in never opens the signup form and never shows the signup message.\n- If the address has an account on the server but this phone has no copy, the message says exactly that instead of telling you to sign in.\n- If the address has no account and you came from sign-in, it says to create one first instead of opening the signup form unasked.\n- Everything from 2.8.10 is unchanged."
   }
 }

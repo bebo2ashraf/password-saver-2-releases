@@ -1,11 +1,11 @@
 {
-  "versionCode": 52,
-  "versionName": "2.8.12",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.12/Password-Saver-2-v2.8.12-arm64-release.apk",
-  "sha256": "d985c2492c9b20d215a97443096d8867f65be277606f7c488f0bbeb61334d845",
+  "versionCode": 53,
+  "versionName": "2.8.13",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.13/Password-Saver-2-v2.8.13-arm64-release.apk",
+  "sha256": "06a805d5e9b257efa2ab6f42f3de0fb6b01302d5e093198e8dcc242bd7afeb44",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.12:\n- تسجيل دخول حقيقي بإيميل وباسورد على شاشة الدخول، من غير ما يكون فيه حساب على الجهاز: التطبيق بيجيب الـsalt من السيرفر، يشتق الباسورد، يدخل، يستلم مفتاح الخزنة المشفّر، يفكّه بالباسورد على الجهاز، ينشئ الحساب هنا، وينزّل الخزنة.\n- باسورد غلط أو إيميل مش موجود: رسالة واحدة «الإيميل أو كلمة السر غلط».\n- شاشة الدخول بقت واضحة: إيميل + باسورد + «تسجيل الدخول بالباسورد»، وتحتها «أو» وزرار جوجل. شاشة «إنشاء حساب» فيها التسجيل بس.\n- باقي حاجات 2.8.11 زي ما هي.",
-    "en": "Version 2.8.12:\n- A real email and password sign-in on the sign-in screen, even when this phone holds no account: the app fetches the salt, stretches the password, signs in, receives the wrapped vault key, opens it with the password here, creates the account on the phone and downloads the vault.\n- A wrong password and an unknown address give one message: the email or the password is wrong.\n- The sign-in screen is now plain: email, password and a sign-in button, then \"or\" and the Google button. The signup screen holds signup only.\n- Everything from 2.8.11 is unchanged."
+    "ar": "تحديث 2.8.13:\n- «نسيت الباسورد؟» بقى لينك واضح تحت خانة الباسورد في شاشة الدخول، والاستعادة كاملة: جوجل + كود تليجرام → استرجاع مفتاح الخزنة المشفّر → باسورد جديد → تحديث الباسورد على السيرفر → دخول بالجديد. ولو الجهاز مفيهوش نسخة من الحساب، الاستعادة بتحطه على الجهاز الأول.\n- زرار جوجل بقى ظاهر في شاشة البداية: لو الإيميل مسجل على السيرفر يوديك تسجيل الدخول، ولو أول مرة يوديك إنشاء حساب (الفحص بتوكن جوجل).\n- زرار «خروج من البرنامج» ثابت آخر قائمة الهامبرجر في كل الشاشات، وبيقفل البرنامج بعد تأكيد.\n- زرار الرجوع في الأندرويد ما بقاش يقفل البرنامج: يرجّع خطوة، ولو انت في الشاشة الرئيسية يسألك «تخرج من البرنامج؟».\n- باقي حاجات 2.8.12 زي ما هي.",
+    "en": "Version 2.8.13:\n- \"Forgot the password?\" is now a clear link under the password field on the sign-in screen, and recovery runs all the way: Google plus a Telegram code, the sealed vault key released, a new password, the server updated, and a sign-in with the new password. A phone with no copy of the account gets it first.\n- The Google button is on the start screen: a registered address goes to sign-in, a new one to signup, checked with the Google token.\n- \"Exit the app\" sits at the bottom of the hamburger menu on every screen and closes the app after a confirmation.\n- The Android back button no longer closes the app: it steps back, and at the home screen it asks whether to leave.\n- Everything from 2.8.12 is unchanged."
   }
 }

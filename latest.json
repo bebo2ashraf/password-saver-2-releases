@@ -1,11 +1,11 @@
 {
-  "versionCode": 45,
-  "versionName": "2.8.5",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.5/Password-Saver-2-v2.8.5-arm64-release.apk",
-  "sha256": "5a86d97eac88ffc3c009c3304deb02bb5f270eb2ae268cbae5f3959ed7d80156",
+  "versionCode": 46,
+  "versionName": "2.8.6",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.6/Password-Saver-2-v2.8.6-arm64-release.apk",
+  "sha256": "8ffd35a9fe29c00a1b6754e386e858e7cc6846a15f20c0efc72f5941c59a2e15",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.5:\n- إنشاء الحساب بقى يتأكد من جوجل على السيرفر: التطبيق بيبعت توكن جوجل، والسيرفر بيتحقق منه إنه للعنوان ده بالظبط قبل ما يعمل الحساب. يعني محدش يقدر يعمل حساب بإيميل حد تاني.\n- لو جوجل ما أكّدش، رسالة واضحة: «سجّل الدخول بجوجل تاني».\n- باقي حاجات 2.8.4 زي ما هي.\n- لازم تحدّث لـ2.8.5 قبل ما تعمل الحساب، لأن السيرفر بقى يرفض أي تسجيل من غير توكن جوجل صحيح.",
-    "en": "Version 2.8.5:\n- Creating an account is now confirmed with Google on the server: the app sends a Google token and the server checks it belongs to that exact address before the account is made, so nobody can register with someone else's email.\n- When Google does not confirm, the message is plain: sign in with Google again.\n- Everything from 2.8.4 is unchanged.\n- Update to 2.8.5 before creating the account: the server now refuses any signup without a valid Google token."
+    "ar": "تحديث 2.8.6:\n- البرنامج بقى يفضل مسجّل دخول بعد ما تقفله وتفتحه تاني: لو التطبيق لقى حسابك ومفتاح الخزنة محفوظين، بيرجع الجلسة على طول بدل ما يطلب تسجيل دخول من الأول.\n- القفل بيظهر عند الفتح زي الأول (البصمة أو قفل الجهاز) بدل شاشة الدخول.\n- الخزنة بترفع للسيرفر أول ما تفتح البرنامج، حتى لو السيرفر لسه ما كانش عنده نسخة منها.\n- على السيرفر: التسجيل بقى بيحفظ رقم الخزنة بتاع الحساب، فالمزامنة بقت مربوطة بالحساب صح.\n- باقي حاجات 2.8.5 زي ما هي.",
+    "en": "Version 2.8.6:\n- The app stays signed in after you close and reopen it: when it finds your account and the saved vault key, it restores the session instead of asking you to sign in again.\n- The app lock (fingerprint or device lock) shows at launch as before, instead of the sign-in screen.\n- The vault uploads to the server as soon as the app opens, even when the server had no copy yet.\n- On the server: registration now stores the account's vault id, so sync is tied to the right account.\n- Everything from 2.8.5 is unchanged."
   }
 }

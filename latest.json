@@ -1,15 +1,15 @@
 {
-  "versionCode": 43,
-  "versionName": "2.8.3",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.3/Password-Saver-2-v2.8.3-arm64-release.apk",
-  "sha256": "8f2673658861f42c858c636de76636bbc231857d4da66ac8b42ae72f3862ed96",
+  "versionCode": 44,
+  "versionName": "2.8.4",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.4/Password-Saver-2-v2.8.4-arm64-release.apk",
+  "sha256": "a702c6979493a4fde7c7c43ad3df2bd5cf1488267b210a8d3ff32cd25507a072",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.3:\n- زرار «ابعت الكود» بقى بيبعت كود التحقق على تليجرام للشات المربوط، بدل مسار واتساب القديم اللي كان بيقول «مش متفعّل».\n- لو تليجرام لسه مش مربوط، الزرار بيبقى مقفول وفيه سطر بيقول «اربط تليجرام الأول، كود التحقق بيوصلك هناك».\n- أول تشغيل، لغة التطبيق بتاخد لغة تليفونه تلقائيًا (عربي/ألماني/إسباني/إنجليزي)، وتفضل محفوظة بعد كده.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد مرة واحدة، وخزنتك المحلية زي ما هي.",
-    "en": "Version 2.8.3:\n- The \"Send the code\" button now sends the verification code over Telegram to the linked chat, instead of the old WhatsApp path that answered \"not switched on\".\n- With Telegram not linked yet, the button stays closed and a line says to link Telegram first, because that is where the code arrives.\n- On first run the app takes the phone's own language (Arabic, German, Spanish or English) and keeps it from then on.\n- After updating, the app asks you to sign in once; your local vault stays untouched."
+    "ar": "تحديث 2.8.4:\n- إصلاح على السيرفر: كود التحقق بقى يتبعت على تليجرام حتى قبل ما الحساب يتعمل، لأن الربط بيحصل والشكل لسه مفتوح. قبل كده السيرفر كان بيرد «مفيش حساب» ويفشل.\n- لو البوت محتاج Start أو محظور، التطبيق بيقول «دوس Start في البوت الأول» بدل رسالة فشل عامة.\n- باقي حاجات 2.8.3 زي ما هي: الزرار بيبعت على تليجرام، لغة التطبيق من التليفون أول مرة، خانة التليفون، والتعريب.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد مرة واحدة، وخزنتك المحلية زي ما هي.",
+    "en": "Version 2.8.4:\n- A server fix: the verification code now goes to Telegram even before the account exists, because the link happens while the form is still open. The server used to answer \"no account\" and fail.\n- When the bot needs Start or is blocked, the app says \"press Start in the bot first\" instead of a generic failure.\n- Everything from 2.8.3 is unchanged: the button sends over Telegram, the app language follows the phone on first run, the phone box, and the localisation.\n- After updating, the app asks you to sign in once; your local vault stays untouched."
   },
   "adminNotes": {
-    "ar": "للأدمن: كود التسجيل بقى من /code/send على الـrelay (تليجرام)، والتحقق من /code/verify، فمسار PhoneVerification/واتساب بقى غير مستخدم. لغة التطبيق بتتقرأ من platformDispatcher أول تشغيل وتتخزن في app_language_v1. التحديث الإجباري من minSupportedVersionCode. الـAPK موقّع بنفس الشهادة 8121e97e…137a9.",
-    "en": "Admin: the signup code now comes from /code/send on the relay (Telegram) and is checked by /code/verify, so the PhoneVerification/WhatsApp path is unused. The app language is taken from platformDispatcher on first run and stored in app_language_v1. A mandatory update is set by minSupportedVersionCode. The APK is signed with the same certificate 8121e97e…137a9."
+    "ar": "للأدمن: /code/send و/code/verify بقوا يقبلوا owner = pending:<email> من pending_telegram_links لما الحساب لسه مش موجود، والكود بيتخزن على نفس الـowner ويتحول للحساب وقت الـregister. أخطاء تليجرام بقت متفرقة: 409 no_start (chat not found أو محظور) و502 telegram_failed مع نص الرد. التحديث الإجباري من minSupportedVersionCode. الـAPK موقّع بنفس الشهادة 8121e97e…137a9.",
+    "en": "Admin: /code/send and /code/verify now accept owner = pending:<email> from pending_telegram_links while the account does not exist yet, and the code is filed under that owner and moves to the account at register. Telegram failures are now distinct: 409 no_start (chat not found or blocked) and 502 telegram_failed with the raw description. A mandatory update is set by minSupportedVersionCode. The APK is signed with the same certificate 8121e97e…137a9."
   }
 }

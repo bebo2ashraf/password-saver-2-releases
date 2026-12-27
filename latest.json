@@ -1,11 +1,11 @@
 {
-  "versionCode": 51,
-  "versionName": "2.8.11",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.11/Password-Saver-2-v2.8.11-arm64-release.apk",
-  "sha256": "1a8d460d404b938e706e72f491032ea7b32de53a230fdb60475fb482121b7a66",
+  "versionCode": 52,
+  "versionName": "2.8.12",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.12/Password-Saver-2-v2.8.12-arm64-release.apk",
+  "sha256": "d985c2492c9b20d215a97443096d8867f65be277606f7c488f0bbeb61334d845",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.11:\n- إصلاح مهم: شاشة «تسجيل الدخول» كانت بعد ما تضغط جوجل تقولك «الإيميل ده مسجل، ادخل بكلمة السر» — كانت بتقرا مسار التسجيل بدل مسار الدخول. اتصلح: مسار الدخول ما بيفتحش شاشة التسجيل خالص، وما بيديش رسالة التسجيل.\n- لو الإيميل عنده حساب على السيرفر بس الجهاز ده مفيهوش نسخة: رسالة واضحة إن الحساب على السيرفر ومش على الجهاز، بدل ما يقولك «مسجل، ادخل».\n- لو الإيميل مش مسجل ودخلت من شاشة الدخول: «مفيش حساب بالإيميل ده. اعمل حساب الأول» — بدل ما يفتح فورم التسجيل من غير ما تقصد.\n- باقي حاجات 2.8.10 زي ما هي.",
-    "en": "Version 2.8.11:\n- Important fix: the sign-in screen answered \"this email is already registered, sign in with the password\" after Google. It was reading the signup path instead of the sign-in path. Fixed: signing in never opens the signup form and never shows the signup message.\n- If the address has an account on the server but this phone has no copy, the message says exactly that instead of telling you to sign in.\n- If the address has no account and you came from sign-in, it says to create one first instead of opening the signup form unasked.\n- Everything from 2.8.10 is unchanged."
+    "ar": "تحديث 2.8.12:\n- تسجيل دخول حقيقي بإيميل وباسورد على شاشة الدخول، من غير ما يكون فيه حساب على الجهاز: التطبيق بيجيب الـsalt من السيرفر، يشتق الباسورد، يدخل، يستلم مفتاح الخزنة المشفّر، يفكّه بالباسورد على الجهاز، ينشئ الحساب هنا، وينزّل الخزنة.\n- باسورد غلط أو إيميل مش موجود: رسالة واحدة «الإيميل أو كلمة السر غلط».\n- شاشة الدخول بقت واضحة: إيميل + باسورد + «تسجيل الدخول بالباسورد»، وتحتها «أو» وزرار جوجل. شاشة «إنشاء حساب» فيها التسجيل بس.\n- باقي حاجات 2.8.11 زي ما هي.",
+    "en": "Version 2.8.12:\n- A real email and password sign-in on the sign-in screen, even when this phone holds no account: the app fetches the salt, stretches the password, signs in, receives the wrapped vault key, opens it with the password here, creates the account on the phone and downloads the vault.\n- A wrong password and an unknown address give one message: the email or the password is wrong.\n- The sign-in screen is now plain: email, password and a sign-in button, then \"or\" and the Google button. The signup screen holds signup only.\n- Everything from 2.8.11 is unchanged."
   }
 }

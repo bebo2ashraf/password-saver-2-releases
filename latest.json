@@ -1,11 +1,11 @@
 {
-  "versionCode": 46,
-  "versionName": "2.8.6",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.6/Password-Saver-2-v2.8.6-arm64-release.apk",
-  "sha256": "8ffd35a9fe29c00a1b6754e386e858e7cc6846a15f20c0efc72f5941c59a2e15",
+  "versionCode": 47,
+  "versionName": "2.8.7",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.7/Password-Saver-2-v2.8.6-arm64-release.apk",
+  "sha256": "f72186bdd5d0cf3d098f749ea8057df0d54398d36234fe9b7d9bc646f0910bbc",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.6:\n- البرنامج بقى يفضل مسجّل دخول بعد ما تقفله وتفتحه تاني: لو التطبيق لقى حسابك ومفتاح الخزنة محفوظين، بيرجع الجلسة على طول بدل ما يطلب تسجيل دخول من الأول.\n- القفل بيظهر عند الفتح زي الأول (البصمة أو قفل الجهاز) بدل شاشة الدخول.\n- الخزنة بترفع للسيرفر أول ما تفتح البرنامج، حتى لو السيرفر لسه ما كانش عنده نسخة منها.\n- على السيرفر: التسجيل بقى بيحفظ رقم الخزنة بتاع الحساب، فالمزامنة بقت مربوطة بالحساب صح.\n- باقي حاجات 2.8.5 زي ما هي.",
-    "en": "Version 2.8.6:\n- The app stays signed in after you close and reopen it: when it finds your account and the saved vault key, it restores the session instead of asking you to sign in again.\n- The app lock (fingerprint or device lock) shows at launch as before, instead of the sign-in screen.\n- The vault uploads to the server as soon as the app opens, even when the server had no copy yet.\n- On the server: registration now stores the account's vault id, so sync is tied to the right account.\n- Everything from 2.8.5 is unchanged."
+    "ar": "تحديث 2.8.7:\n- شاشة الدخول ما بقتش تقول لو الإيميل ده عنده حساب ولا لأ: رد واحد «الإيميل أو كلمة السر غلط» في الحالتين، فمحدش يقدر يعرف مين عنده حساب من الشاشة.\n- على السيرفر: نفس الرد الموحّد، والـsalt بيرجع قيمة ثابتة لأي إيميل حتى لو مش مسجل، وسؤال «هل الإيميل موجود» اتقفل.\n- باقي حاجات 2.8.6 زي ما هي.",
+    "en": "Version 2.8.7:\n- The sign-in screen no longer says whether an email has an account: one answer, \"the email or the password is wrong\", in both cases, so the screen cannot be used to find out who is registered.\n- On the server: the same single answer, the salt comes back as a stable value for any address even when it is not registered, and the \"does this email exist\" check is closed.\n- Everything from 2.8.6 is unchanged."
   }
 }

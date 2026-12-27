@@ -1,11 +1,11 @@
 {
-  "versionCode": 47,
-  "versionName": "2.8.7",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.7/Password-Saver-2-v2.8.7-arm64-release.apk",
-  "sha256": "f72186bdd5d0cf3d098f749ea8057df0d54398d36234fe9b7d9bc646f0910bbc",
+  "versionCode": 48,
+  "versionName": "2.8.8",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.8/Password-Saver-2-v2.8.8-arm64-release.apk",
+  "sha256": "ee407c1a2df0abab7ff8a5c1b01764ca06d57ca0c4af0bd644cb56bc1373ec83",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.7:\n- شاشة الدخول ما بقتش تقول لو الإيميل ده عنده حساب ولا لأ: رد واحد «الإيميل أو كلمة السر غلط» في الحالتين، فمحدش يقدر يعرف مين عنده حساب من الشاشة.\n- على السيرفر: نفس الرد الموحّد، والـsalt بيرجع قيمة ثابتة لأي إيميل حتى لو مش مسجل، وسؤال «هل الإيميل موجود» اتقفل.\n- باقي حاجات 2.8.6 زي ما هي.",
-    "en": "Version 2.8.7:\n- The sign-in screen no longer says whether an email has an account: one answer, \"the email or the password is wrong\", in both cases, so the screen cannot be used to find out who is registered.\n- On the server: the same single answer, the salt comes back as a stable value for any address even when it is not registered, and the \"does this email exist\" check is closed.\n- Everything from 2.8.6 is unchanged."
+    "ar": "تحديث 2.8.8:\n- شاشة بداية جديدة: اختيارين واضحين «إنشاء حساب» و«تسجيل الدخول» قبل أي فورم، وكمان الدخول كزائر.\n- لو الإيميل اللي جوجل رجّعه عنده حساب على السيرفر، التطبيق يوديك صفحة الدخول بنفس الإيميل مع رسالة «الإيميل ده مسجل، ادخل بكلمة السر» بدل ما يعيد التسجيل من الأول.\n- البحث بقى يوحّد الهمزات والتشكيل: «احمد» بيلاقي «أحمد»، و«صلاة» بيلاقي «صلاه».\n- مولّد الباسورد ما يطلعش باسورد ناقص مجموعة من المجموعات اللي اخترتها.\n- باقي حاجات 2.8.7 زي ما هي.",
+    "en": "Version 2.8.8:\n- A new start screen with two clear choices, Create an account and Sign in, before any form, plus the guest way in.\n- When the Google address already has an account on the server, the app takes you to sign-in with that address and the message \"this email is already registered, sign in with the password\" instead of starting signup again.\n- Search folds Arabic letter forms: typing without hamza finds the record that has it.\n- The password generator can no longer return a password missing one of the chosen character sets.\n- Everything from 2.8.7 is unchanged."
   }
 }

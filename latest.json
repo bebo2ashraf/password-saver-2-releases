@@ -1,15 +1,15 @@
 {
-  "versionCode": 32,
-  "versionName": "2.7.2",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.7.2/Password-Saver-2-v2.7.2-arm64-release.apk",
-  "sha256": "dd3a9c51a21ce1d31c52da6c2632aa3d877d655de033766670e3a22fc3f44abc",
+  "versionCode": 35,
+  "versionName": "2.7.5",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.7.5/Password-Saver-2-v2.7.5-arm64-release.apk",
+  "sha256": "4f7feac4cd10bdbe14e1cc79404660f9df2808943a94c2be114d91604d170890",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.7.2:\n- شاشة الدخول بقى فيها زرار واحد كبير: «الدخول أو التسجيل بحساب جوجل». بيفتح حسابات جوجل اللي على التليفون، وأول مرة بيعمل الحساب وبعدها بيدخّل.\n- بعد جوجل بيطلب منك باسورد للحساب، عشان اللي معاه الإيميل ميدخلش لوحده.\n- فيه طريق «الدخول كزائر» مع تحذير أحمر واضح إن اللي بتحفظه مش بيترفع على السيرفر.\n- الخزنة بترفع على السيرفر أول ما تعمل حساب، والنتيجة بتظهر لك في الشاشة.\n- الأدمن الأساسي ثابت بالإيميل، وأي حساب تاني بيبدأ مستخدم عادي.\n- زرار الحالة بالصور الجديدة، والهيدر العربي اتظبط، وكل النصوص عربي.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد، وخزنتك المحلية زي ما هي.",
-    "en": "Version 2.7.2:\n- One big button on the sign-in screen: \"Sign in or create the account with Google\". It opens the Google accounts on the phone; the first time it creates the account, after that it signs in.\n- After Google you choose the account password, so holding the email alone does not open the vault.\n- There is a guest path with a clear red warning that what you save is not uploaded.\n- The vault uploads as soon as the account exists, and the result is shown on screen.\n- The primary admin is fixed by email; any other account starts as a regular user.\n- New status button artwork, fixed Arabic header, and every string translated.\n- After updating, the app asks you to sign in again; your local vault stays untouched."
+    "ar": "تحديث 2.7.5:\n- مفتاح تشفير خاص لكل حساب، متخزن مغلف على السيرفر، والخزنة بتتفتح بيه على أي تليفون بنفس الباسورد.\n- استرجاع الحساب بتحققين: تسجيل الدخول بجوجل، وكود على بوت تليجرام، وبعدهم بس تقدر تحط باسورد جديد.\n- الترحيل بيحصل مرة واحدة أوتوماتيك أول دخول بعد التحديث، ومعاه نسخة احتياطية قبل أي تغيير.\n- تغيير الباسورد بيعيد تغليف المفتاح، وحذف الحساب بيمسح كل حاجة من التليفون ومن السيرفر.\n- الأدمن الأساسي بقى على السيرفر: بيشوف عدد الحسابات وقايمتها، ويقدر يشيل حساب، من غير ما يشوف باسورد حد.\n- «رقم التليفون (واتساب)» بقى «رقم التليفون»، وخطوة ربط تليجرام في التسجيل.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد، وخزنتك المحلية زي ما هي.",
+    "en": "Version 2.7.5:\n- Every account gets its own vault key, kept wrapped on the server, so the same password opens the vault on another phone.\n- Recovery needs two proofs: a Google sign-in and a code from the Telegram bot, and only then a new password.\n- The move to the account key happens once, automatically, at the first sign-in after the update, with a backup first.\n- Changing the password re-wraps the key, and deleting the account wipes the phone and the server.\n- The primary admin now lives on the server: account count and list, and removing an account, never a password.\n- \"Phone number (WhatsApp)\" is now \"Phone number\", plus the Telegram link step at signup.\n- After updating, the app asks you to sign in again; your local vault stays untouched."
   },
   "adminNotes": {
-    "ar": "للأدمن: الأدمن الأساسي ثابت بالإيميل abanobashrafwadea2018@gmail.com في الكود، ومش بيتغير بأول حساب. الرفع بقى على الوسيط vault-relay.abanobashrafwadea2018.workers.dev. الخروج الإجباري بعد التحديث شغال. مفيش تغيير في شكل الخزنة، والـAPK موقّع بنفس الشهادة 8121e97e…137a9.",
-    "en": "Admin: build 31 fixes the version constant in code (it was 28 and the app compares against it), so the forced sign-out now fires once per user after the update and the app no longer offers itself the same update. No change to the vault or backup format; the APK is signed with the same certificate 8121e97e…137a9."
+    "ar": "للأدمن: الأدمن الأساسي ثابت بالإيميل abanobashrafwadea2018@gmail.com على السيرفر نفسه، والدور بيتراجع مع كل دخول فمستحيل يبقى فيه أدمنين. المفتاح المغلف ومفتاح الاسترجاع متخزنين على السيرفر (نسخة الاسترجاع مشفرة بمفتاح سري ومش بتتفتح غير بعد التحققين). الـAPK موقّع بنفس الشهادة 8121e97e…137a9.",
+    "en": "Admin: the primary admin is fixed by email on the server and the role is repaired on every login, so two admins cannot exist. The wrapped key and the recovery key live on the server (the recovery copy is sealed with a Worker secret and opens only after both proofs). The APK is signed with the same certificate 8121e97e…137a9."
   }
 }

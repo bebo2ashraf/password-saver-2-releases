@@ -1,15 +1,15 @@
 {
-  "versionCode": 41,
-  "versionName": "2.8.1",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.1/Password-Saver-2-v2.8.1-arm64-release.apk",
-  "sha256": "8b8122098fe0e8152b24af4cf60207e35df1346e2a7ef64663a80ca6ef05f21e",
+  "versionCode": 42,
+  "versionName": "2.8.2",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.2/Password-Saver-2-v2.8.2-arm64-release.apk",
+  "sha256": "72f37c55fba25949b1f7054c92f84754ea4b146d20a4a02692065ee4d3b483c4",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.1:\n- إصلاح سبب فشل الاتصال بالسيرفر: التطبيق كان بيبعت الطلب HTTP عادي على بورت ٤٤٣ بعد تعديل الـDNS، والسيرفر كان بيرد 400 من غير ما الطلب يوصله. بقى بيعمل TLS بنفسه على العنوان اللي وصله، فالربط والتسجيل والدخول بيرجعوا يشتغلوا.\n- ربط تليجرام: دوسة واحدة بترجّع كود ٦ أرقام على الشاشة (أو سبب الفشل بالعربي).\n- باقي حاجات 2.8.0 زي ما هي: البصمة/قفل التليفون، الجلسة المحفوظة، قفل التطبيق، وضع الزائر، بانر التحديث بالحجم والبروجرس، والرفع التلقائي أول دخول.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد مرة واحدة، وخزنتك المحلية زي ما هي.",
-    "en": "Version 2.8.1:\n- Fix for the reason server calls failed: after the DNS change the app sent a plain HTTP request to port 443, and the server answered 400 without ever seeing the request. It now does TLS itself on the address it resolved, so linking, signup and sign-in work again.\n- Telegram linking: one tap returns a six-digit code on screen (or the reason it failed, in Arabic).\n- Everything from 2.8.0 is unchanged: fingerprint/phone lock, the kept session, the app lock, guest mode, the update banner with size and progress, and the automatic first-sign-in upload.\n- After updating, the app asks you to sign in once; your local vault stays untouched."
+    "ar": "تحديث 2.8.2:\n- خانة التليفون اتصلحت: كود البلد بقى في اختيار الدولة بس، والخانة فيها الرقم المحلي لوحده وبيبان كامل.\n- لو لصقت أو كتبت الرقم بـ+20 أو 0020 أو بصفر في الأول، التطبيق بيشيلهم لوحده بدل ما يرفض الرقم.\n- رسالة الخطأ بقت واضحة: «الرقم ناقص أرقام: محتاج ١٠ أرقام» أو «الرقم زيادة».\n- تعريب كامل: شاشات الإضافة والتعديل والتفاصيل، رسائل الأخطاء، أدوار الأدمن، وكل نص ثابت بقى يتبع اللغة المختارة.\n- وصف التحديث في البانر بقى بلغة التطبيق.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد مرة واحدة، وخزنتك المحلية زي ما هي.",
+    "en": "Version 2.8.2:\n- The phone box is fixed: the country code lives on the country picker only, the box holds the local number alone and shows all of it.\n- A number pasted or typed with +20, 0020 or a leading zero is cleaned automatically instead of being refused.\n- The error is plain: \"the number is short, it needs 10 digits\" or \"the number is long\".\n- Full localisation: the add/edit and detail screens, error messages, admin roles, and every fixed string now follow the chosen language.\n- The update banner describes the release in the app's language.\n- After updating, the app asks you to sign in once; your local vault stays untouched."
   },
   "adminNotes": {
-    "ar": "للأدمن: RelayClient بيغلّف السوكيت بـSecureSocket.secure(host) بعد ما يحل الاسم (عادي أو DoH)، فالـSNI والتحقق من الشهادة على الاسم الحقيقي. أداة الفحص: app/tool/probe_link.dart بترجع 200 + كود من /code/link. التحديث الإجباري من minSupportedVersionCode. الـAPK موقّع بنفس الشهادة 8121e97e…137a9.",
-    "en": "Admin: RelayClient now wraps the socket with SecureSocket.secure(host) after resolving the name (plain DNS or DoH), so SNI and the certificate check use the real name. Probe: app/tool/probe_link.dart returns 200 with a code from /code/link. A mandatory update is set by minSupportedVersionCode. The APK is signed with the same certificate 8121e97e…137a9."
+    "ar": "للأدمن: CountryPhone.national بيشيل 00 والكود والصفر الأول قبل التحقق، وفورمتر على الخانة بيمنع دخول الكود جواها. التعريب: ~٦٨ نص ثابت اتحول لـL.t/L.f، و٥٤ مفتاح قديم بقوا غير مستخدمين (بقايا تدفّق واتساب). التحديث الإجباري من minSupportedVersionCode. الـAPK موقّع بنفس الشهادة 8121e97e…137a9.",
+    "en": "Admin: CountryPhone.national strips 00, the dial code and the trunk zero before validation, and an input formatter keeps the code out of the box. Localisation: ~68 hardcoded strings moved to L.t/L.f and 54 old keys are now unused (WhatsApp-flow leftovers). A mandatory update is set by minSupportedVersionCode. The APK is signed with the same certificate 8121e97e…137a9."
   }
 }

@@ -1,11 +1,11 @@
 {
-  "versionCode": 44,
-  "versionName": "2.8.4",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.4/Password-Saver-2-v2.8.4-arm64-release.apk",
-  "sha256": "a702c6979493a4fde7c7c43ad3df2bd5cf1488267b210a8d3ff32cd25507a072",
+  "versionCode": 45,
+  "versionName": "2.8.5",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.5/Password-Saver-2-v2.8.5-arm64-release.apk",
+  "sha256": "5a86d97eac88ffc3c009c3304deb02bb5f270eb2ae268cbae5f3959ed7d80156",
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.4:\n- إصلاح على السيرفر: كود التحقق بقى يتبعت على تليجرام حتى قبل ما الحساب يتعمل، لأن الربط بيحصل والشكل لسه مفتوح. قبل كده السيرفر كان بيرد «مفيش حساب» ويفشل.\n- لو البوت محتاج Start أو محظور، التطبيق بيقول «دوس Start في البوت الأول» بدل رسالة فشل عامة.\n- باقي حاجات 2.8.3 زي ما هي: الزرار بيبعت على تليجرام، لغة التطبيق من التليفون أول مرة، خانة التليفون، والتعريب.\n- بعد التحديث التطبيق بيطلب تسجيل الدخول من جديد مرة واحدة، وخزنتك المحلية زي ما هي.",
-    "en": "Version 2.8.4:\n- A server fix: the verification code now goes to Telegram even before the account exists, because the link happens while the form is still open. The server used to answer \"no account\" and fail.\n- When the bot needs Start or is blocked, the app says \"press Start in the bot first\" instead of a generic failure.\n- Everything from 2.8.3 is unchanged: the button sends over Telegram, the app language follows the phone on first run, the phone box, and the localisation.\n- After updating, the app asks you to sign in once; your local vault stays untouched."
+    "ar": "تحديث 2.8.5:\n- إنشاء الحساب بقى يتأكد من جوجل على السيرفر: التطبيق بيبعت توكن جوجل، والسيرفر بيتحقق منه إنه للعنوان ده بالظبط قبل ما يعمل الحساب. يعني محدش يقدر يعمل حساب بإيميل حد تاني.\n- لو جوجل ما أكّدش، رسالة واضحة: «سجّل الدخول بجوجل تاني».\n- باقي حاجات 2.8.4 زي ما هي.\n- لازم تحدّث لـ2.8.5 قبل ما تعمل الحساب، لأن السيرفر بقى يرفض أي تسجيل من غير توكن جوجل صحيح.",
+    "en": "Version 2.8.5:\n- Creating an account is now confirmed with Google on the server: the app sends a Google token and the server checks it belongs to that exact address before the account is made, so nobody can register with someone else's email.\n- When Google does not confirm, the message is plain: sign in with Google again.\n- Everything from 2.8.4 is unchanged.\n- Update to 2.8.5 before creating the account: the server now refuses any signup without a valid Google token."
   }
 }

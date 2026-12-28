@@ -1,12 +1,12 @@
 {
-  "versionCode": 58,
-  "versionName": "2.8.18",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.18/Password-Saver-2-v2.8.18-arm64-release.apk",
-  "sha256": "c9c319dbaf38621f009638a7cabe23d060c8d9a7204668d265dc7397059742c2",
-  "size": 26268907,
+  "versionCode": 59,
+  "versionName": "2.8.19",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.19/Password-Saver-2-v2.8.19-arm64-release.apk",
+  "sha256": "7f2506fe2023f91d4152828a47e7b1cb884812d3623175c3167dba6b898f1439",
+  "size": 26257071,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.18:\n- مربع «كل كلمات المرور» في لوحة التحكم بقى يعرض الرقم الحقيقي اللي على السيرفر، حتى لو صفر، وتحته سطر صغير يقول من كام حساب اتبلغ (مثلاً «من حساب واحد»). الشرطة اتشالت، ومفيش رقم بس لما السيرفر ما يردش.\n- إصلاح: حقل الموقع في إضافة/تعديل الباسورد بقى يرفض أي نص مش عنوان ويب حقيقي (كان ممكن يقبل نص زي ../../etc/passwd).\n- تحصين المدخلات: أي نص غريب في أي حقل بيتخزن زي ما هو ومش بيتنفذ، والبحث بيتعامل معاه كنص عادي، واستيراد ملف خبيث أو مشوّه بيرجع رسالة واضحة بدل ما يقع.\n- تحسينات أمان على السيرفر: رفض أي حرف تحكم في المدخلات، وحد أقصى لحجم أي طلب، وحدود على عدد الطلبات.",
-    "en": "Version 2.8.18:\n- The All passwords tile on the dashboard now shows the real total the server holds, even when it is zero, with a small line under it saying how many accounts reported (for example From 1 account). The dash is gone; a number is only missing when the server did not answer.\n- Fixed: the website field in add/edit now refuses anything that is not a real web address (it could accept a string like ../../etc/passwd).\n- Input hardening: a hostile value in any field is stored exactly as typed and never executed, search treats it as plain text, and importing a hostile or broken file says so plainly instead of crashing.\n- Server-side security: control characters refused, a cap on every request body, and rate limits."
+    "ar": "تحديث 2.8.19:\n- تنضيف الكود الميت: شاشة الإدارة القديمة (Admin overview) والـwidget اللي مبقاش مستخدم اتشالوا، مع 54 نص ترجمة مبقاش لهم أي استخدام. مفيش أي تغيير في الشكل أو السلوك، والحجم قل شوية.\n- صور المواقع: المسار اتأكد إنه لسه شغال بالكامل — صورة حقيقية بتتنزّل وبتتعرض، وأي حاجة مش صورة (صفحة HTML أو رد 404 أو ملف ناقص) بترفض بهدوء من غير ما التطبيق يقع.\n- المزامنة: لو الرفع فشل، التطبيق بيحاول تاني لوحده بعد ٣٠ ثانية، وكمان بيزامن أول ما ترجع للتطبيق.\n- كارت كلمات المرور في لوحة التحكم بقى يعرض الرقم الحقيقي مع سطر «من كام حساب».\n",
+    "en": "Version 2.8.19:\n- Dead code removed: the old Admin overview screen and an unused widget are gone, with 54 unused translation strings. No visual or behavioural change, and the file is a little smaller.\n- Site icons: the whole path is re-tested - a real icon downloads and is drawn, and anything that is not an image (an HTML page, a 404 body, a half-written file) is refused quietly with no crash.\n- Sync: a failed upload is retried on its own after 30 seconds, and a sync also runs when the app comes back to the foreground.\n- The passwords tile on the dashboard shows the real total with the From N accounts line.\n"
   }
 }

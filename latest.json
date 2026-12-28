@@ -1,12 +1,12 @@
 {
-  "versionCode": 63,
-  "versionName": "2.8.23",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.23/Password-Saver-2-v2.8.23-arm64-release.apk",
-  "sha256": "15649ddf93338969fb634e9256c2a4c372c47302fec2fdd33ff5f3d06c8f7009",
-  "size": 26322607,
+  "versionCode": 64,
+  "versionName": "2.8.24",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.24/Password-Saver-2-v2.8.24-arm64-release.apk",
+  "sha256": "9ef8c1617918aa0ace56bf16891ed347299206a2d03f9821c76852f962bb3bd4",
+  "size": 26322603,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.23:\n- كارت المزامنة بقى يقول الحقيقة: «آخر رد من السيرفر» بيعرض كود الرد ونص السيرفر زي ما هما (مثلاً HTTP 500 · السبب)، أو رسالة الشبكة لو الطلب ما خرجش. مفيش «نجاح» بيتكتب غير لما السيرفر يرد 200/201 فعلاً.\n- لو مفيش حاجة محتاجة تترفع، الكارت بيقول «nothing to upload» بالنص بدل ما يعدّيها نجاح.\n- رفع الخزنة بقى ينزل في صندوق الحساب الصح: السيرفر بقى يربط الخزنة بالحساب حتى لو الاسم اللي بيبعته التطبيق مش مطابق لاسم المستخدم (بيطابق الإيميل كمان)، فالأرقام في الداشبورد بتتحدّث.\n- تاب «التاجات» بقى نسخة من «التصنيفات» بالحرف: بحث نظيف بعرض الشاشة، أزرار إضافة/تعديل بنفس الشكل، قفل لكل تاج (المقفول ما يتغيرش اسمه ولا يتمسح)، اختيار متعدد بالضغط المطول، وحذف جماعي بيقول عدد الباسوردات المتأثرة قبل ما ينفّذ.\n- كل محاولة رفع بتتسجل على السيرفر (نجحت أو فشلت بسببها) عشان أي مشكلة تبقى قابلة للتشخيص من برّه.\n",
-    "en": "Version 2.8.23:\n- The sync card tells the truth: a new line shows the server's own reply (status and its words, e.g. HTTP 500 · reason), or the network error when the request never left. A success is recorded only on a real 200/201.\n- Nothing to upload is said out loud instead of being dressed up as a success.\n- An upload lands on the right account: the server links the vault to the account even when the name the app sends is not the username column (it matches the email too), so the dashboard numbers update.\n- The Tags tab is now the Categories tab's twin: full-width search, the same add/edit pills, a lock per tag (a locked tag cannot be renamed or deleted), long-press multi-select, and a bulk delete that says how many passwords are affected first.\n- Every upload attempt is recorded on the server, whether it worked or not.\n"
+    "ar": "تحديث 2.8.24:\n- كارت المزامنة بقى بيتكلم بلغة التطبيق: «مفيش حاجة محتاجة تترفع · سحب: 3 سجلات · HTTP 200» بدل السطور الإنجليزية.\n- الفشل بيقول سببه: «رفع: HTTP 500 · <نص السيرفر>» — الكود ونص السيرفر بيفضلوا زي ما هما، والباقي بلغة التطبيق.\n- رسائل الحالة جوه الرد اتعرّبت كمان: مفيش رد / مفيش عنوان سيرفر / لسه مفيش حاجة على السيرفر / الخزنة ما اتفتحتش.\n- التطبيق بقى يبعت معرّف الحساب مع كل رفع، والسيرفر بيربط بيه مش بالاسم — فتغيير الاسم أو الصورة مش بيكسر ربط الخزنة.\n",
+    "en": "Version 2.8.24:\n- The sync card now speaks the app's language instead of English lines.\n- A failure says why: the HTTP status and the server's own words stay raw, everything around them is translated.\n- The app sends the account id with every upload and the server links on it, not on the name, so changing the name or the picture cannot break the vault's link.\n"
   }
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 64,
-  "versionName": "2.8.24",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.24/Password-Saver-2-v2.8.24-arm64-release.apk",
-  "sha256": "9ef8c1617918aa0ace56bf16891ed347299206a2d03f9821c76852f962bb3bd4",
-  "size": 26322603,
+  "versionCode": 65,
+  "versionName": "2.8.25",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.25/Password-Saver-2-v2.8.25-arm64-release.apk",
+  "sha256": "cc2055842042768c0d1fa5bd46d179263c61956bf107e952d61a4fc7a8d88f4a",
+  "size": 27634884,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.24:\n- كارت المزامنة بقى بيتكلم بلغة التطبيق: «مفيش حاجة محتاجة تترفع · سحب: 3 سجلات · HTTP 200» بدل السطور الإنجليزية.\n- الفشل بيقول سببه: «رفع: HTTP 500 · <نص السيرفر>» — الكود ونص السيرفر بيفضلوا زي ما هما، والباقي بلغة التطبيق.\n- رسائل الحالة جوه الرد اتعرّبت كمان: مفيش رد / مفيش عنوان سيرفر / لسه مفيش حاجة على السيرفر / الخزنة ما اتفتحتش.\n- التطبيق بقى يبعت معرّف الحساب مع كل رفع، والسيرفر بيربط بيه مش بالاسم — فتغيير الاسم أو الصورة مش بيكسر ربط الخزنة.\n",
-    "en": "Version 2.8.24:\n- The sync card now speaks the app's language instead of English lines.\n- A failure says why: the HTTP status and the server's own words stay raw, everything around them is translated.\n- The app sends the account id with every upload and the server links on it, not on the name, so changing the name or the picture cannot break the vault's link.\n"
+    "ar": "تحديث 2.8.25:\n- حماية حساب صاحبه بقت قاعدة ثابتة في الكود: مفيش أي حساب — ولا أدمن أساسي تاني — يقدر يغيّر رتبتك أو يحظرك أو يحذفك أو يفضي خزنتك، وكل محاولة بتتسجل.\n- كل إجراء من أدمن غير صاحب الحساب بقى طلب موافقة: مفيش تنفيذ قبل موافقتك. شاشة «طلبات مستنية» تقولك مين طلب إيه وعلى مين وليه، وتوافق أو ترفض، وصاحب الطلب بيوصله الرد.\n- جرس إشعارات بعدّاد في الهيدر: إشعاراتك إنت، وعندك إنت كمان كل أحداث النظام ومحاولات الرفض، مع سجل دائم منفصل للمحاولات على حسابك.\n- الحسابات المحذوفة: قايمة للأدمن الأساسي بكل بيانات الحساب المحذوف من غير أي باسورد.\n- الاسم والصورة: تقدر تغيّر اسمك وتختار صورة من الكاميرا أو المعرض بقص مربّع، وبيظهروا في التطبيق. مش مستخدمين في الربط، فتغييرهم مش بيأثر على الخزنة.\n- شاشة الحساب المحظور والمحذوف بتقول السبب.\n",
+    "en": "Version 2.8.25:\n- The owner's account is protected in code: no account, not even another primary admin, can change its role, block it, delete it or empty its vault, and every attempt is written down.\n- Every action by an admin other than the owner becomes a request: nothing runs before the owner approves it. A new screen lists who asked for what, on whom and why, with approve and reject.\n- A bell with an unread count: the account's own events, and for the owner every system event including refused attempts, plus a separate permanent record of attempts on his account.\n- Deleted accounts: a list for the primary admin with the account's details and never a password.\n- Name and picture: change the display name and pick a picture from the camera or the gallery with a square crop. Neither is used for linking, so changing them cannot affect the vault.\n- The blocked and deleted screens say the reason.\n"
   }
 }

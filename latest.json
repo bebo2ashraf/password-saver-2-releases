@@ -1,12 +1,12 @@
 {
-  "versionCode": 59,
-  "versionName": "2.8.19",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.19/Password-Saver-2-v2.8.19-arm64-release.apk",
-  "sha256": "7f2506fe2023f91d4152828a47e7b1cb884812d3623175c3167dba6b898f1439",
-  "size": 26257071,
+  "versionCode": 60,
+  "versionName": "2.8.20",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.20/Password-Saver-2-v2.8.20-arm64-release.apk",
+  "sha256": "e115aab2d6d2b0269c7eed5dbf83165691da1fd4e67fa82feb28ca21c439fe8f",
+  "size": 26257067,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.19:\n- تنضيف الكود الميت: شاشة الإدارة القديمة (Admin overview) والـwidget اللي مبقاش مستخدم اتشالوا، مع 54 نص ترجمة مبقاش لهم أي استخدام. مفيش أي تغيير في الشكل أو السلوك، والحجم قل شوية.\n- صور المواقع: المسار اتأكد إنه لسه شغال بالكامل — صورة حقيقية بتتنزّل وبتتعرض، وأي حاجة مش صورة (صفحة HTML أو رد 404 أو ملف ناقص) بترفض بهدوء من غير ما التطبيق يقع.\n- المزامنة: لو الرفع فشل، التطبيق بيحاول تاني لوحده بعد ٣٠ ثانية، وكمان بيزامن أول ما ترجع للتطبيق.\n- كارت كلمات المرور في لوحة التحكم بقى يعرض الرقم الحقيقي مع سطر «من كام حساب».\n",
-    "en": "Version 2.8.19:\n- Dead code removed: the old Admin overview screen and an unused widget are gone, with 54 unused translation strings. No visual or behavioural change, and the file is a little smaller.\n- Site icons: the whole path is re-tested - a real icon downloads and is drawn, and anything that is not an image (an HTML page, a 404 body, a half-written file) is refused quietly with no crash.\n- Sync: a failed upload is retried on its own after 30 seconds, and a sync also runs when the app comes back to the foreground.\n- The passwords tile on the dashboard shows the real total with the From N accounts line.\n"
+    "ar": "تحديث 2.8.20:\n- شاشة «النسخة على السيرفر» بقى فيها كارت «حالة المزامنة»: آخر محاولة، آخر نجاح، آخر خطأ بكلامه، وعدد التغييرات اللي لسه منتظرة ترفع. لو الرفع فشل هتلاقي سبب واضح بدل ما تسأل «ليه مش بيرفع».\n- «السماح بتصوير الشاشة» في الإعدادات: بيظهر للأدمن الأساسي بس (ومش موجود خالص لأي حساب تاني)، افتراضي مقفول، والفتحة مؤقتة — أول ما تقفل التطبيق وتفتحه الحماية ترجع.\n- المزامنة بتحاول تاني لوحدها بعد فشل، وبتزامن كمان أول ما ترجع للتطبيق.\n- تنضيف وصيانة: صور الشاشات المرجعية اتجددت على الحالة الحالية، وشوية كود ونصوص قديمة اتشالت من غير أي تغيير في الشكل.\n",
+    "en": "Version 2.8.20:\n- The Server copy screen now carries a Sync state card: last attempt, last success, the last error in its own words, and how many changes are still waiting to go up. A failed upload says why instead of leaving you guessing.\n- Allow screenshots in Settings: shown to the primary admin only (absent for every other account), off by default, and only for as long as the app stays open - closing and reopening the app restores the protection.\n- A failed sync retries on its own, and a sync also runs when the app comes back to the foreground.\n- Housekeeping: the reference screenshots were regenerated against the current UI, and some dead code and unused strings were removed with no visual change.\n"
   }
 }

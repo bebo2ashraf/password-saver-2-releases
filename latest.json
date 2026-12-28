@@ -1,12 +1,12 @@
 {
-  "versionCode": 62,
-  "versionName": "2.8.22",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.22/Password-Saver-2-v2.8.22-arm64-release.apk",
-  "sha256": "3b57ba745cbeea3f96cf4cb338734f82ec637176fb5c334997a61e2aebf5a3b5",
+  "versionCode": 63,
+  "versionName": "2.8.23",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.23/Password-Saver-2-v2.8.23-arm64-release.apk",
+  "sha256": "15649ddf93338969fb634e9256c2a4c372c47302fec2fdd33ff5f3d06c8f7009",
   "size": 26322607,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.22:\n- شاشة واحدة فيها تابين: «التاجات» و«التصنيفات».\n- التاجات بقى ليها كل اللي كان للتصنيفات: قايمة بعدد الباسوردات اللي على كل تاج، إضافة تاج، تغيير الاسم، حذف بتأكيد بيقول إيه اللي هيحصل للباسوردات، بحث، حالة فاضية، وسحب للتحديث.\n- أي تعديل على تاج بينعكس فورًا على الباسوردات اللي عليه. حذف التاج بيشيله من الباسوردات بس — الباسوردات نفسها ما بتتمسحش.\n- إصلاح المزامنة (من 2.8.21): التطبيق بياخد رقم الخزنة اللي الحساب مالكه، فالرفع بينزل في صندوق الحساب والأرقام بتتحدّث.\n",
-    "en": "Version 2.8.22:\n- One screen with two tabs: Tags and Categories.\n- Tags now have everything categories had: a list with how many passwords carry each tag, add, rename, delete with a confirmation that says what happens to the passwords, search, an empty state, and pull to refresh.\n- Every change to a tag reaches the passwords on it at once. Deleting a tag only removes the label; the passwords themselves are never deleted.\n- Sync fix (from 2.8.21): the app takes the vault id the account already owns, so an upload lands in the account's box and the numbers update.\n"
+    "ar": "تحديث 2.8.23:\n- كارت المزامنة بقى يقول الحقيقة: «آخر رد من السيرفر» بيعرض كود الرد ونص السيرفر زي ما هما (مثلاً HTTP 500 · السبب)، أو رسالة الشبكة لو الطلب ما خرجش. مفيش «نجاح» بيتكتب غير لما السيرفر يرد 200/201 فعلاً.\n- لو مفيش حاجة محتاجة تترفع، الكارت بيقول «nothing to upload» بالنص بدل ما يعدّيها نجاح.\n- رفع الخزنة بقى ينزل في صندوق الحساب الصح: السيرفر بقى يربط الخزنة بالحساب حتى لو الاسم اللي بيبعته التطبيق مش مطابق لاسم المستخدم (بيطابق الإيميل كمان)، فالأرقام في الداشبورد بتتحدّث.\n- تاب «التاجات» بقى نسخة من «التصنيفات» بالحرف: بحث نظيف بعرض الشاشة، أزرار إضافة/تعديل بنفس الشكل، قفل لكل تاج (المقفول ما يتغيرش اسمه ولا يتمسح)، اختيار متعدد بالضغط المطول، وحذف جماعي بيقول عدد الباسوردات المتأثرة قبل ما ينفّذ.\n- كل محاولة رفع بتتسجل على السيرفر (نجحت أو فشلت بسببها) عشان أي مشكلة تبقى قابلة للتشخيص من برّه.\n",
+    "en": "Version 2.8.23:\n- The sync card tells the truth: a new line shows the server's own reply (status and its words, e.g. HTTP 500 · reason), or the network error when the request never left. A success is recorded only on a real 200/201.\n- Nothing to upload is said out loud instead of being dressed up as a success.\n- An upload lands on the right account: the server links the vault to the account even when the name the app sends is not the username column (it matches the email too), so the dashboard numbers update.\n- The Tags tab is now the Categories tab's twin: full-width search, the same add/edit pills, a lock per tag (a locked tag cannot be renamed or deleted), long-press multi-select, and a bulk delete that says how many passwords are affected first.\n- Every upload attempt is recorded on the server, whether it worked or not.\n"
   }
 }

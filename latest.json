@@ -1,12 +1,12 @@
 {
-  "versionCode": 60,
-  "versionName": "2.8.20",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.20/Password-Saver-2-v2.8.20-arm64-release.apk",
-  "sha256": "e115aab2d6d2b0269c7eed5dbf83165691da1fd4e67fa82feb28ca21c439fe8f",
-  "size": 26257067,
+  "versionCode": 62,
+  "versionName": "2.8.22",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.22/Password-Saver-2-v2.8.22-arm64-release.apk",
+  "sha256": "3b57ba745cbeea3f96cf4cb338734f82ec637176fb5c334997a61e2aebf5a3b5",
+  "size": 26322607,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.20:\n- شاشة «النسخة على السيرفر» بقى فيها كارت «حالة المزامنة»: آخر محاولة، آخر نجاح، آخر خطأ بكلامه، وعدد التغييرات اللي لسه منتظرة ترفع. لو الرفع فشل هتلاقي سبب واضح بدل ما تسأل «ليه مش بيرفع».\n- «السماح بتصوير الشاشة» في الإعدادات: بيظهر للأدمن الأساسي بس (ومش موجود خالص لأي حساب تاني)، افتراضي مقفول، والفتحة مؤقتة — أول ما تقفل التطبيق وتفتحه الحماية ترجع.\n- المزامنة بتحاول تاني لوحدها بعد فشل، وبتزامن كمان أول ما ترجع للتطبيق.\n- تنضيف وصيانة: صور الشاشات المرجعية اتجددت على الحالة الحالية، وشوية كود ونصوص قديمة اتشالت من غير أي تغيير في الشكل.\n",
-    "en": "Version 2.8.20:\n- The Server copy screen now carries a Sync state card: last attempt, last success, the last error in its own words, and how many changes are still waiting to go up. A failed upload says why instead of leaving you guessing.\n- Allow screenshots in Settings: shown to the primary admin only (absent for every other account), off by default, and only for as long as the app stays open - closing and reopening the app restores the protection.\n- A failed sync retries on its own, and a sync also runs when the app comes back to the foreground.\n- Housekeeping: the reference screenshots were regenerated against the current UI, and some dead code and unused strings were removed with no visual change.\n"
+    "ar": "تحديث 2.8.22:\n- شاشة واحدة فيها تابين: «التاجات» و«التصنيفات».\n- التاجات بقى ليها كل اللي كان للتصنيفات: قايمة بعدد الباسوردات اللي على كل تاج، إضافة تاج، تغيير الاسم، حذف بتأكيد بيقول إيه اللي هيحصل للباسوردات، بحث، حالة فاضية، وسحب للتحديث.\n- أي تعديل على تاج بينعكس فورًا على الباسوردات اللي عليه. حذف التاج بيشيله من الباسوردات بس — الباسوردات نفسها ما بتتمسحش.\n- إصلاح المزامنة (من 2.8.21): التطبيق بياخد رقم الخزنة اللي الحساب مالكه، فالرفع بينزل في صندوق الحساب والأرقام بتتحدّث.\n",
+    "en": "Version 2.8.22:\n- One screen with two tabs: Tags and Categories.\n- Tags now have everything categories had: a list with how many passwords carry each tag, add, rename, delete with a confirmation that says what happens to the passwords, search, an empty state, and pull to refresh.\n- Every change to a tag reaches the passwords on it at once. Deleting a tag only removes the label; the passwords themselves are never deleted.\n- Sync fix (from 2.8.21): the app takes the vault id the account already owns, so an upload lands in the account's box and the numbers update.\n"
   }
 }

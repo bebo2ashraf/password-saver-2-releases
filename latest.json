@@ -1,12 +1,13 @@
 {
   "versionCode": 70,
   "versionName": "2.8.30",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.30/Password-Saver-2-v2.8.30-arm64-release.apk",
+  "apkUrl": "https://vault-relay.abanobashrafwadea2018.workers.dev/update/apk",
   "sha256": "49df909170ae3483f177ba806e6bc87df9eaf2ef118cb729cbeaeb5b6f005aff",
   "size": 30496482,
   "minSupportedVersionCode": 0,
   "notes": {
     "ar": "تحديث 2.8.30:\n- شاشة القفل اتصلحت: زرار البصمة على شاشة القفل نفسها، والبصمة بتظهر لوحدها أول ما الشاشة تفتح، والصفحة الزيادة اتشالت.\n- طريقتين واضحين على نفس الشاشة: البصمة أو كلمة سر الحساب. الباسورد بيدخّلك عادي، والغلط بيطلع رسالة واضحة، ورسالة «الموبايل ده عليه حساب بالفعل» مابقتش تظهر هنا.\n- حفظ الإعدادات: اللغة والدارك/اللايت وقفل التطبيق ومدته ومنع السكرين شوت كلهم بيتحفظوا على الجهاز وبيفضلوا زي ما ظبطتهم بعد إغلاق التطبيق أو إعادة تشغيل الموبايل.\n- سجل الأحداث: تقدر تحدد سطور وتسمحها، والسجل بيسجّل عملية المسح نفسها (كام سطر ومين وامتى).\n- الضغط على أي اسم في السجل بيفتح صفحة حساب الشخص.\n- صفحة حساب الشخص بقى فيها «الحساب ده بيحتفظ بإيه»: عدد كلمات المرور، وأسماء الأقسام والتصنيفات اللي عنده (أسماء بس، مفيش أي كلمة سر).\n",
     "en": "Version 2.8.30:\n- The lock screen is fixed: the fingerprint button sits on the lock screen itself, the prompt comes up by itself when the screen opens, and the extra page is gone.\n- Two clear ways in on the same screen: the fingerprint, or the account password. The password signs you in, a wrong one says so plainly, and the signup message about the phone already having an account no longer appears here.\n- Settings are kept: language, dark and light, the app lock and its timer, and blocking screenshots all stay exactly as you set them after the app closes or the phone restarts.\n- The action log: pick rows and clear them, and the log records the clearing itself (how many, by whom, when).\n- Tapping a name in the log opens that person's account page.\n- The account page now has a what-this-account-keeps panel: the password count and the names of their sections and tags (names only, never a password).\n"
-  }
+  },
+  "apkUrlFallback": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.30/Password-Saver-2-v2.8.30-arm64-release.apk"
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 68,
-  "versionName": "2.8.28",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.28/Password-Saver-2-v2.8.28-arm64-release.apk",
-  "sha256": "b0ab12f3e9ffbee7262c12f96aab92750a6495c801398b943c8de4fc448ac5fc",
-  "size": 28532104,
+  "versionCode": 69,
+  "versionName": "2.8.29",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.29/Password-Saver-2-v2.8.29-arm64-release.apk",
+  "sha256": "b0b2242c3ec07fe1ce36e0d4cc21c4a4f91216b1ec4b7f13c5ed0c0a95e38a9e",
+  "size": 30496438,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.28:\n- إصلاح اللغة: كل النصوص الناقصة في العربي والألماني والإسباني اتضافت (٣٧ مفتاح ناقص + ٤٨ في الألماني والإسباني)، فمفيش نص إنجليزي ظاهر جوه الشاشات العربية غير الأسماء والبيانات الحقيقية.\n- أسماء الأحداث بقت عربية («مزامنة الخزنة»، «حظر حساب»… إلخ) بدل ما كانت إنجليزي.\n- صفحة الشخص: صف «آخر تحديث» جديد بيقول نسخة التطبيق اللي الشخص عليها ووقت آخر تحديث، وصف «آخر مزامنة» اتشال.\n- التطبيق بقى يبعت نسخته للسيرفر مع الدخول ومع كل مزامنة، والأدمن يشوفها في صفحة الحساب.\n- «آخر حدث» بقى بيوصف آخر حركة على الحساب بالعربي مع وقتها.\n",
-    "en": "Version 2.8.28:\n- Language fix: every missing string in Arabic, German and Spanish is filled in (37 missing keys plus 48 each in German and Spanish), so no English is left on the Arabic screens except real names and data.\n- Event names are translated (vault sync, account ban and the rest) instead of showing English.\n- Person page: a new last-update row shows the app version that person is on and when it was last reported; the old last-sync row is gone.\n- The app now reports its version to the server on sign-in and on every sync, and admins see it on the account page.\n- The last-event row describes the account's latest action in Arabic, with its time.\n"
+    "ar": "تحديث 2.8.29:\n- دليل الاستخدام الجديد: ٢٥ قسم بالترتيب من أول ما تفتح التطبيق لحد الوضع كزائر، وكل قسم فيه صورة حقيقية من التطبيق نفسه بدل الرسمات القديمة.\n- الدليل بالأربع لغات (عربي وإنجليزي وألماني وإسباني)، والأقسام الإدارية بتظهر للأدمن بس.\n- تعديل بيانات الحساب: زرار «تعديل البيانات» جوه «حسابك» — تغيير اسم المستخدم بفحص إنه مش مستخدم، وتغيير رقم الموبايل بكود بيتبعت على الرقم الجديد ومايتحفظش قبل التأكيد، والإيميل ظاهر ومقفول لأنه مربوط بجوجل.\n- كل تغيير في البيانات بيتسجل في السجل باسم الإجراء، والحساب الموقوف مايتعدلش.\n- رقم الموبايل بقى اختياري وقت التسجيل، وتقدر تختار الكود يوصلك على إيميلك ولا على تيليجرام.\n- زرار «انسخ الكود» جوه رسالة كود تيليجرام: ضغطة واحدة والكود في الكليبورد.\n- تحقق الإيميل جاهز في التطبيق والسيرفر، وبيبدأ يبعت أول ما مفتاح خدمة الإرسال يتحط — من غير تحديث جديد.\n- ترجمات ناقصة اتظبطت (منها شرح الاستيراد في شاشة التصدير).\n",
+    "en": "Version 2.8.29:\n- A new help guide: 25 sections from first launch to guest mode, each with a real screenshot of the app instead of the old drawings.\n- The guide is in all four languages (Arabic, English, German, Spanish), and the admin sections appear only to an admin.\n- Editing your details: an Edit your details button inside Your account. The username changes with a check that it is free, the phone number changes with a code sent to the new number and is not saved before it is confirmed, and the email is shown locked because it belongs to Google.\n- Every change is written to the log under the action name, and a held account cannot be edited.\n- The phone number is now optional at sign-up, and you choose whether the code goes to your email or to Telegram.\n- A copy button inside the Telegram code message: one tap and the code is in the clipboard.\n- Email verification is ready in the app and the server, and starts sending as soon as the mail service key is set, with no new build.\n- Missing translations filled in, including the import explanation on the export screen.\n"
   }
 }

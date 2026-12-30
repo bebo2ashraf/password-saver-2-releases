@@ -1,12 +1,12 @@
 {
-  "versionCode": 74,
-  "versionName": "2.8.35",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.35/Password-Saver-2-v2.8.35-arm64-release.apk",
-  "sha256": "8514b769d76600bd5833462a970d7582216d2afa03edc3df92fbd9e40ecf6166",
-  "size": 31217322,
+  "versionCode": 75,
+  "versionName": "2.8.36",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.36/Password-Saver-2-v2.8.36-arm64-release.apk",
+  "sha256": "4d8e56b6609b2769ac7c833e0d46155d8ac15a5039408cc57d175c57987c516a",
+  "size": 30320362,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.35:\n- الملء التلقائي: الخزنة بقت خدمة تعبئة تلقائية في أندرويد. لما تطبيق أو موقع يطلب إيميل أو كلمة سر، النظام بيعرض شعار الخزنة، تفتحها ببصمتك، وتختار الحساب فيتكتب لوحده. ولو سجلت دخول جديد في مكان تاني، الخزنة بتسألك تحفظه.\n- اختصارين تحت أيقونة التطبيق (ضغطة طويلة): «لوحة سريعة» و«كلمة سر جديدة».\n- الترتيب في كل القوائم: كلمات السر، الأقسام، التصنيفات، الأشخاص — وكل قائمة بتفتكر اختيارك.\n- إصلاح عنوان الهيدر في السمة الأبيض-أزرق الغامق (كان لونه غامق على خلفية غامقة).\n- إصلاح صف الأقسام اللي كان بيطلع بره الشاشة.\n- شيل باقات السمة القديمة اللي ملهاش لازمة، وفاضل أربع باقات.\n- الترجمة: ٩٧٧ مفتاح في الأربع لغات، مفيش مفتاح ناقص في أي لغة.\n",
-    "en": "Version 2.8.35:\n- Autofill: the vault is now a real Android autofill service. When an app or a site asks for an email or a password, the system offers the vault, you open it with your fingerprint, and the account you pick is typed in. A new sign-in elsewhere is offered to the vault for saving.\n- Two shortcuts under the app icon (long press): \"Quick dashboard\" and \"New password\".\n- Sorting in every list: passwords, sections, categories, people, each list remembering its own choice.\n- Fixed the header title in the dark white-blue style, which was dark on a dark background.\n- Fixed the sections row that ran off the side of the screen.\n- Removed the old theme packs that were no longer wanted; four packs remain.\n- Translation: 977 keys in all four languages, none missing in any language.\n"
+    "ar": "تحديث 2.8.36:\n- سمتين جديدتين: Sage (شريط أخضر غامق فوق صفحة كريمي) و Emerald (أخضر زمردي على أسود). الاتنين في الأربع لغات.\n- الإعدادات بقت تتنفذ في اللحظة: السمة، حجم الخط، عرض كلمات السر كروت أو قايمة، إظهار كلمة السر افتراضيًا، الاهتزاز والصوت عند النسخ. مش محتاج تقفل التطبيق وتفتحه تاني.\n- إصلاح زر «عرض كلمات السر» (كروت / قايمة) اللي كان مش بيغيّر حاجة.\n- صوت النسخ بقى مسموع: كان بيطلع على قناة أصوات النظام اللي بتسكت لما أصوات اللمس تكون مقفولة أو الموبايل على صامت، وبقى على قناة الوسائط.\n- الاهتزاز عند النسخ بقى أوضح (كان نقرة خفيفة جدًا مش بتحس بيها).\n- نافذة الملء التلقائي بقت خلفية سوداء داكنة ونص أبيض ناصع، سطرين واضحين، ومش بتغطي زر الصفحة.\n- نص زر Emerald بقى غامق جدًا بدل الأبيض عشان يبان.\n",
+    "en": "Version 2.8.36:\n- Two new styles: Sage (a dark green band over a cream page) and Emerald (emerald on black). Both in all four languages.\n- Settings now apply the moment they are changed: the style, the font size, passwords as cards or as one row each, showing passwords by default, and the buzz and the note on copy. No need to close the app and open it again.\n- Fixed the «Passwords shown as» control (cards / list), which changed nothing.\n- The copy note is audible now: it played on the system-sounds stream, which is silent when touch sounds are off or the phone is on vibrate; it plays on the media stream.\n- The buzz on copy is stronger (it was a tick too light to feel).\n- The autofill popup is a near-black card with pure white text, two clear lines, and it no longer covers the page's own button.\n- Emerald's button ink is near-black instead of white, so the label reads.\n"
   }
 }

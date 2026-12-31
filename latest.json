@@ -1,13 +1,13 @@
 {
-  "versionCode": 81,
-  "versionName": "2.8.42",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.42/Password-Saver-2-v2.8.42-arm64-release.apk",
-  "sha256": "a67b9e97eba3a579a46a8e378c241a2e7211c693bfd759f43c924b1d47e83aa8",
-  "size": 29979229,
+  "versionCode": 82,
+  "versionName": "2.8.43",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.43/Password-Saver-2-v2.8.43-arm64-release.apk",
+  "sha256": "9acfebb7d366baadd26097a244e56cf69e02db7e05f0087958180c5fba0d0816",
+  "size": 30044765,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "notes": {
-    "ar": "تحديث 2.8.42:\n- التحديث بقى نافذة واحدة تظهر أول ما التطبيق يتفتح\n- التحديثات المهمة إجبارية، والعادية فيها «بعدين»\n- شيلنا البنر وتنبيهات التحديث من جوه البرنامج\n- زرار واحد «التحقق من التحديث» في «المزيد» بنقطة حمراء لما فيه تحديث\n- نافذة التحديث بارتفاع ثابت والزراير ثابتة\n",
-    "en": "Version 2.8.42:\n- The update is one window that opens when the app starts\n- Important updates are mandatory; ordinary ones have «Later»\n- The banner and the in-app update notices are gone\n- One «Check for updates» button in «More», with a red dot when a release is waiting\n- The update window has a fixed height with the buttons in place\n"
+    "ar": "تحديث 2.8.43:\n- مقاس خط خامس «صغير جدًا» مع ترتيب الخمسة مقاسات\n- عداد القفل (٣٠ فتحة) بيرجع صفر لما تغيّر باسورد الخزنة\n- زرار «حذف كل الحسابات» بقى بيفضّي السيرفر كله بتأكيد كتابي\n- الزائر اللي عنده باسوردات على الموبايل بيسأله مرة: يرفعهم ولا يسيبهم\n- سطر في الإعدادات لرفع الباسوردات اللي لسه على الموبايل بس\n- تأمين: السيرفر بيرفض أي صندوق من غير حساب، والتطبيق بيفتح روابط الويب بس\n",
+    "en": "Version 2.8.43:\n- A fifth font step, Extra small, with the five steps in order\n- The lock counter of thirty openings starts again when the vault password changes\n- «Clear the accounts» now empties the whole server, after the word is typed\n- A guest with passwords on the phone is asked once: upload them or keep them here\n- A settings row uploads the passwords that are still only on this phone\n- Hardening: the relay refuses a vault box with no account behind it, and the app opens web links only\n"
   }
 }

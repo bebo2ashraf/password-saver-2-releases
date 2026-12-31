@@ -1,12 +1,12 @@
 {
-  "versionCode": 79,
-  "versionName": "2.8.40",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.40/Password-Saver-2-v2.8.40-arm64-release.apk",
-  "sha256": "98667cfd85e49f0021ae84ac4ebfd934c3ed05f1d3aa59f067ef1b9c9d38eb2a",
+  "versionCode": 80,
+  "versionName": "2.8.41",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.41/Password-Saver-2-v2.8.41-arm64-release.apk",
+  "sha256": "5a232115b55fc964660c9c48a436340edb5a57aa32bb20e9a16fc2da1bc844d9",
   "size": 30044765,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.40:\n- شيلنا شاشة باسورد الحساب من القفل خالص\n- القفل بقفل بصمة أو رمز بس\n- بعد ٣٠ فتحة تسجيل خروج وترجع لصفحة البداية\n- تصليح العدّاد اللي كان بيظهر صفر\n- تصليح نص فيه رقم غلط في شاشة القفل\n- تغيير الرمز بيصفّر العدّاد\n",
-    "en": "Version 2.8.40:\n- The account password screen is gone from the lock\n- The lock asks for the fingerprint or the PIN only\n- After 30 openings you are signed out, back to the start page\n- Fixed the counter that showed zero\n- Fixed a lock screen line with a wrong number in it\n- Changing the PIN starts the count again\n"
+    "ar": "تحديث 2.8.41:\n- تحذير قبل استيراد أي ملف غير مشفّر\n- نص الاستيراد بقى يقول إن الملف مشفّر\n- لوحة التحكم بقت في «المزيد» للإدارة\n- الملء التلقائي: مطابقة أدق للمواقع والتطبيقات\n- تنبيه واضح لو خدمة الملء مش مختارة على الموبايل\n",
+    "en": "Version 2.8.41:\n- A warning before importing an unencrypted file\n- The import text now says the file is encrypted\n- The dashboard moved to «More», for the administration\n- Autofill matches sites and apps more precisely\n- A clear warning when the phone's Autofill service is not chosen\n"
   }
 }

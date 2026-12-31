@@ -1,12 +1,12 @@
 {
-  "versionCode": 77,
-  "versionName": "2.8.38",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.38/Password-Saver-2-v2.8.38-arm64-release.apk",
-  "sha256": "951dc5614f69a2ef830c49ce203c31a35ff516ada4918c991603a0d4042a77a4",
-  "size": 29911845,
+  "versionCode": 78,
+  "versionName": "2.8.39",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.39/Password-Saver-2-v2.8.39-arm64-release.apk",
+  "sha256": "5628416fb5b16a0fc5504d12c69923fd279dbfaac1e04579e0c0eca027328e21",
+  "size": 30044765,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.38:\n- شيل السمة الدهبي\n- تصليح الخلفية اللي كانت بتظهر وتختفي\n- أسماء السمات بالعربي\n- حماية إضافية للعمليات الخطيرة\n- تنبيه لحفظ باسورد الخزنة\n",
-    "en": "Version 2.8.38:\n- Removed the gold style\n- Fixed the background that appeared and vanished\n- Theme names in Arabic\n- Extra protection for dangerous actions\n- A reminder to keep the vault password safe\n"
+    "ar": "تحديث 2.8.39:\n- الإعدادات بقت جوه «المزيد» في مكان واحد\n- قفل التطبيق كل نص ساعة، وتقدر تختار المدة\n- رمز PIN من ست أرقام للموبايل اللي مفيهوش بصمة\n- بعد ٣٠ فتحة للقفل بيطلب الباسورد تاني\n- «تسجيل الخروج» بيسجّل خروج فعلي من الحساب\n- كروت كلمات السر في وضع «قائمة» بقت كارت واحد\n- أكواد التحقق أوضح وأسهل في الكتابة\n- إصلاحات في العرض والألوان\n",
+    "en": "Version 2.8.39:\n- Settings moved inside «More», all in one place\n- The app lock every half hour, with the length you choose\n- A six-digit PIN for a phone without a fingerprint\n- After 30 openings the password is asked for again\n- «Sign out» really signs out of the account\n- The list view is one long card instead of one card each\n- Clearer, easier verification codes\n- Display and colour fixes\n"
   }
 }

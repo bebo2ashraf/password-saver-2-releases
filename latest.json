@@ -1,12 +1,13 @@
 {
-  "versionCode": 80,
-  "versionName": "2.8.41",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.41/Password-Saver-2-v2.8.41-arm64-release.apk",
-  "sha256": "5a232115b55fc964660c9c48a436340edb5a57aa32bb20e9a16fc2da1bc844d9",
-  "size": 30044765,
+  "versionCode": 81,
+  "versionName": "2.8.42",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.42/Password-Saver-2-v2.8.42-arm64-release.apk",
+  "sha256": "a67b9e97eba3a579a46a8e378c241a2e7211c693bfd759f43c924b1d47e83aa8",
+  "size": 29979229,
   "minSupportedVersionCode": 0,
+  "mandatory": false,
   "notes": {
-    "ar": "تحديث 2.8.41:\n- تحذير قبل استيراد أي ملف غير مشفّر\n- نص الاستيراد بقى يقول إن الملف مشفّر\n- لوحة التحكم بقت في «المزيد» للإدارة\n- الملء التلقائي: مطابقة أدق للمواقع والتطبيقات\n- تنبيه واضح لو خدمة الملء مش مختارة على الموبايل\n",
-    "en": "Version 2.8.41:\n- A warning before importing an unencrypted file\n- The import text now says the file is encrypted\n- The dashboard moved to «More», for the administration\n- Autofill matches sites and apps more precisely\n- A clear warning when the phone's Autofill service is not chosen\n"
+    "ar": "تحديث 2.8.42:\n- التحديث بقى نافذة واحدة تظهر أول ما التطبيق يتفتح\n- التحديثات المهمة إجبارية، والعادية فيها «بعدين»\n- شيلنا البنر وتنبيهات التحديث من جوه البرنامج\n- زرار واحد «التحقق من التحديث» في «المزيد» بنقطة حمراء لما فيه تحديث\n- نافذة التحديث بارتفاع ثابت والزراير ثابتة\n",
+    "en": "Version 2.8.42:\n- The update is one window that opens when the app starts\n- Important updates are mandatory; ordinary ones have «Later»\n- The banner and the in-app update notices are gone\n- One «Check for updates» button in «More», with a red dot when a release is waiting\n- The update window has a fixed height with the buttons in place\n"
   }
 }

@@ -1,12 +1,12 @@
 {
-  "versionCode": 78,
-  "versionName": "2.8.39",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.39/Password-Saver-2-v2.8.39-arm64-release.apk",
-  "sha256": "5628416fb5b16a0fc5504d12c69923fd279dbfaac1e04579e0c0eca027328e21",
+  "versionCode": 79,
+  "versionName": "2.8.40",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.40/Password-Saver-2-v2.8.40-arm64-release.apk",
+  "sha256": "98667cfd85e49f0021ae84ac4ebfd934c3ed05f1d3aa59f067ef1b9c9d38eb2a",
   "size": 30044765,
   "minSupportedVersionCode": 0,
   "notes": {
-    "ar": "تحديث 2.8.39:\n- الإعدادات بقت جوه «المزيد» في مكان واحد\n- قفل التطبيق كل نص ساعة، وتقدر تختار المدة\n- رمز PIN من ست أرقام للموبايل اللي مفيهوش بصمة\n- بعد ٣٠ فتحة للقفل بيطلب الباسورد تاني\n- «تسجيل الخروج» بيسجّل خروج فعلي من الحساب\n- كروت كلمات السر في وضع «قائمة» بقت كارت واحد\n- أكواد التحقق أوضح وأسهل في الكتابة\n- إصلاحات في العرض والألوان\n",
-    "en": "Version 2.8.39:\n- Settings moved inside «More», all in one place\n- The app lock every half hour, with the length you choose\n- A six-digit PIN for a phone without a fingerprint\n- After 30 openings the password is asked for again\n- «Sign out» really signs out of the account\n- The list view is one long card instead of one card each\n- Clearer, easier verification codes\n- Display and colour fixes\n"
+    "ar": "تحديث 2.8.40:\n- شيلنا شاشة باسورد الحساب من القفل خالص\n- القفل بقفل بصمة أو رمز بس\n- بعد ٣٠ فتحة تسجيل خروج وترجع لصفحة البداية\n- تصليح العدّاد اللي كان بيظهر صفر\n- تصليح نص فيه رقم غلط في شاشة القفل\n- تغيير الرمز بيصفّر العدّاد\n",
+    "en": "Version 2.8.40:\n- The account password screen is gone from the lock\n- The lock asks for the fingerprint or the PIN only\n- After 30 openings you are signed out, back to the start page\n- Fixed the counter that showed zero\n- Fixed a lock screen line with a wrong number in it\n- Changing the PIN starts the count again\n"
   }
 }

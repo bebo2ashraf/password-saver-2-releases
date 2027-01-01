@@ -1,13 +1,13 @@
 {
-  "versionCode": 82,
-  "versionName": "2.8.43",
-  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.43/Password-Saver-2-v2.8.43-arm64-release.apk",
-  "sha256": "9acfebb7d366baadd26097a244e56cf69e02db7e05f0087958180c5fba0d0816",
-  "size": 30044765,
+  "versionCode": 83,
+  "versionName": "2.8.44",
+  "apkUrl": "https://github.com/bebo2ashraf/password-saver-2-releases/releases/download/v2.8.44/Password-Saver-2-v2.8.44-arm64-release.apk",
+  "sha256": "8c8626d434d1f2f25524b75292a58c27e0cd62f00beddd847751ebc4739860e6",
+  "size": 29956638,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "notes": {
-    "ar": "تحديث 2.8.43:\n- مقاس خط خامس «صغير جدًا» مع ترتيب الخمسة مقاسات\n- عداد القفل (٣٠ فتحة) بيرجع صفر لما تغيّر باسورد الخزنة\n- زرار «حذف كل الحسابات» بقى بيفضّي السيرفر كله بتأكيد كتابي\n- الزائر اللي عنده باسوردات على الموبايل بيسأله مرة: يرفعهم ولا يسيبهم\n- سطر في الإعدادات لرفع الباسوردات اللي لسه على الموبايل بس\n- تأمين: السيرفر بيرفض أي صندوق من غير حساب، والتطبيق بيفتح روابط الويب بس\n",
-    "en": "Version 2.8.43:\n- A fifth font step, Extra small, with the five steps in order\n- The lock counter of thirty openings starts again when the vault password changes\n- «Clear the accounts» now empties the whole server, after the word is typed\n- A guest with passwords on the phone is asked once: upload them or keep them here\n- A settings row uploads the passwords that are still only on this phone\n- Hardening: the relay refuses a vault box with no account behind it, and the app opens web links only\n"
+    "ar": "تحديث 2.8.44:\n- حذف الشاشات والملفات اللي مفيش حاجة بتستخدمها: شاشة الإدارة، شاشة الباسورد الجديد، شاشة تنبيه التحديث، شاشة تحقق التليفون، وصوت النسخ — ومعاهم ٢٦٣ مفتاح ترجمة مش مستخدم\n- صف «رمز PIN» اتشال من الإعدادات خلاص؛ الـ PIN بقى في أول تشغيل بس\n- صف جديد في الإعدادات: تأكيد قبل الحفظ أو التعديل أو الحذف — شغال من الأول (بصمة، أو PIN لو مفيش بصمة، أو باسورد الخزنة لو مفيش ولا واحد فيهم)\n- محاولات كلمة السر: ٥ غلط تستنى دقيقة، ٧ تستنى ٥ دقايق، ١٠ تقفل ٣٠ دقيقة — والعدّاد بيتصفّر أول ما تدخل صح\n- كود التحقق رجع ٨ حروف وأرقام في مجموعتين (XXXX-XXXX)\n- إيميل الكود: الكود أول حاجة في مربع رمادي، عربي بس، ومتبعت HTML ونص عادي\n",
+    "en": "Version 2.8.44:\n- The screens and files nothing used are gone: the admin screen, the new-password screen, the update notice, the phone-verification screen and the copy sound, with 263 unused translation keys\n- The 'PIN code' row is out of the settings; the PIN belongs to the first run only\n- A new settings row asks before saving, editing or deleting anything, on by default (fingerprint, or the PIN when there is no fingerprint, or the vault password when neither is set)\n- Wrong account passwords: five wait a minute, seven wait five, ten lock for thirty, and the count starts again on a good sign-in\n- The verification code is eight characters in two groups of four again\n- The code mail leads with the code in a grey box, Arabic only, sent as HTML and plain text\n"
   }
 }
